@@ -1,0 +1,62 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Server_My_Messenger.Models;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace Server_My_Messenger
+{
+    public class UserService
+    {
+        private readonly LocalMessangerDbContext _context;
+        public UserService(LocalMessangerDbContext context) { _context = context; }
+
+        public async Task<User?> GetUserByLoginAsync(string login)
+        {
+            return await _context.Users
+                .Include(u => u.Role)
+                .FirstOrDefaultAsync(u => u.Login == login);
+        }
+
+        public bool VerifyPassword(User user, string plainPassword)
+        {
+            if (user == null || string.IsNullOrEmpty(user.Password) || string.IsNullOrEmpty(plainPassword))
+                return false;
+            var decrypted = EncryptionHelper.SafeDecryptString(user.Password);
+            return decrypted == plainPassword;
+        }
+
+        public async Task<User> CreateUserAsync(User user)
+        {
+            if (!string.IsNullOrEmpty(user.Password))
+                user.Password = EncryptionHelper.EncryptString(user.Password);
+            _context.Users.Add(user);
+            await _context.SaveChangesAsync();
+            return user;
+        }
+
+        public async Task UpdateUserAsync(User user)
+        {
+            if (!string.IsNullOrEmpty(user.Password))
+                user.Password = EncryptionHelper.EncryptString(user.Password);
+            _context.Users.Update(user);
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task<User?> GetUserByIdAsync(int id)
+        {
+            return await _context.Users
+                .Include(u => u.Role)
+                .FirstOrDefaultAsync(u => u.Id == id);
+        }
+
+        public async Task<List<User>> GetAllUsersAsync()
+        {
+            return await _context.Users
+                .Include(u => u.Role)
+                .ToListAsync();
+        }
+
+
+    }
+}
