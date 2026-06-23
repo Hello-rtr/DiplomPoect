@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hello\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041D\u0430\u0441\u0438\u043B\u0438\u0435\\tests products\\ConsoleEncryption\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C0652CE-CDCD-43EE-87F1-61F7242705DE}|ConsoleEncryption\\ConsoleEncryption.csproj|c:\\users\\hello\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u0430\u0441\u0438\u043B\u0438\u0435\\tests products\\consoleencryption\\consoleencryption\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C0652CE-CDCD-43EE-87F1-61F7242705DE}|ConsoleEncryption\\ConsoleEncryption.csproj|solutionrelative:consoleencryption\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041D\u0430\u0441\u0438\u043B\u0438\u0435\\tests products\\ConsoleEncryption\\ConsoleEncryption\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleEncryption\\Program.cs",
+              "ToolTip": "C:\\Users\\hello\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041D\u0430\u0441\u0438\u043B\u0438\u0435\\tests products\\ConsoleEncryption\\ConsoleEncryption\\Program.cs",
+              "RelativeToolTip": "ConsoleEncryption\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T20:09:29.162Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

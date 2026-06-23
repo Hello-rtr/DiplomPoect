@@ -1,0 +1,14 @@
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\bin\Debug\net8.0\ConsoleEncryption.exe
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\bin\Debug\net8.0\ConsoleEncryption.deps.json
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\bin\Debug\net8.0\ConsoleEncryption.runtimeconfig.json
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\bin\Debug\net8.0\ConsoleEncryption.dll
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\bin\Debug\net8.0\ConsoleEncryption.pdb
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.AssemblyInfoInputs.cache
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.AssemblyInfo.cs
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.csproj.CoreCompileInputs.cache
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.dll
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\refint\ConsoleEncryption.dll
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.pdb
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ConsoleEncryption.genruntimeconfig.cache
+C:\Users\hello\OneDrive\Рабочий стол\Насилие\tests products\ConsoleEncryption\ConsoleEncryption\obj\Debug\net8.0\ref\ConsoleEncryption.dll
